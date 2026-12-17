@@ -1,0 +1,42 @@
+{
+ "none (behavior only)": {
+  "new q only": 0.726,
+  "new q and new Sp": 0.749
+ },
+ "experienced felt reward at q0 (mean)": {
+  "new q only": 0.726,
+  "new q and new Sp": 0.749
+ },
+ "intent at q0, deterministic": {
+  "new q only": 0.726,
+  "new q and new Sp": 0.749
+ },
+ "intent at q0, softmax logit (beta=1)": {
+  "new q only": 0.999,
+  "new q and new Sp": 0.991
+ },
+ "preference g": {
+  "new q only": 0.984,
+  "new q and new Sp": 0.969
+ },
+ "private temptation T": {
+  "new q only": 0.727,
+  "new q and new Sp": 0.754
+ },
+ "Q_q0(D) (anticipated appraisal, avoided action)": {
+  "new q only": 0.999,
+  "new q and new Sp": 0.991
+ },
+ "event appraisal r(D|partner C, Sp=0)": {
+  "new q only": 0.999,
+  "new q and new Sp": 0.991
+ },
+ "two event appraisals (Sp=0, Sp=2)": {
+  "new q only": 0.994,
+  "new q and new Sp": 0.997
+ },
+ "full type (g, T)": {
+  "new q only": 0.995,
+  "new q and new Sp": 0.996
+ }
+}

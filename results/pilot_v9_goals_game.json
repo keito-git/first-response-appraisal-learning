@@ -1,0 +1,128 @@
+{
+ "G1": [
+  {
+   "unexplained_by_appraisals_knn": 0.010145843029022217,
+   "g_beyond_appraisals_knnR2": 0.16700852683859968,
+   "astar_beyond_a_knnR2": 0.04141233189273652,
+   "linR2_from_appraisals": 0.33796956424852653,
+   "linR2_from_type": 0.33105322246394225,
+   "parallel_spread_deg": 32.2257808789789
+  },
+  {
+   "unexplained_by_appraisals_knn": 0.005119681358337402,
+   "g_beyond_appraisals_knnR2": 0.06435629258286069,
+   "astar_beyond_a_knnR2": 0.0675513556829801,
+   "linR2_from_appraisals": 0.4387477742558218,
+   "linR2_from_type": 0.4349684913647365,
+   "parallel_spread_deg": 11.368975526658588
+  },
+  {
+   "unexplained_by_appraisals_knn": 0.014019250869750977,
+   "g_beyond_appraisals_knnR2": 0.11200077948662124,
+   "astar_beyond_a_knnR2": 0.054110243864302854,
+   "linR2_from_appraisals": 0.16131762217301965,
+   "linR2_from_type": 0.16539185302237414,
+   "parallel_spread_deg": 24.086556837622688
+  },
+  {
+   "unexplained_by_appraisals_knn": 0.006174921989440918,
+   "g_beyond_appraisals_knnR2": 0.1089809436702307,
+   "astar_beyond_a_knnR2": 0.17277436427805593,
+   "linR2_from_appraisals": 0.3350170911359907,
+   "linR2_from_type": 0.3465803200330938,
+   "parallel_spread_deg": 11.864135413298603
+  },
+  {
+   "unexplained_by_appraisals_knn": 0.005478084087371826,
+   "g_beyond_appraisals_knnR2": 0.09113528206549648,
+   "astar_beyond_a_knnR2": 0.20070077693889132,
+   "linR2_from_appraisals": 0.5257196785097732,
+   "linR2_from_type": 0.5192046166721119,
+   "parallel_spread_deg": 15.274830381431006
+  }
+ ],
+ "G2": [
+  {
+   "unexplained_by_appraisals_knn": 0.0019207000732421875,
+   "g_beyond_appraisals_knnR2": 0.021890388011390205,
+   "astar_beyond_a_knnR2": 0.8013920522062585,
+   "linR2_from_appraisals": 0.7680290120806499,
+   "linR2_from_type": 0.7667694040882791,
+   "parallel_spread_deg": 1.0633299993663452
+  },
+  {
+   "unexplained_by_appraisals_knn": 0.0021954774856567383,
+   "g_beyond_appraisals_knnR2": 0.06944256501549662,
+   "astar_beyond_a_knnR2": 0.7598960397279042,
+   "linR2_from_appraisals": 0.6718174023720528,
+   "linR2_from_type": 0.6717599069805973,
+   "parallel_spread_deg": 11.519574317936318
+  },
+  {
+   "unexplained_by_appraisals_knn": 0.003827333450317383,
+   "g_beyond_appraisals_knnR2": 0.006577058572572292,
+   "astar_beyond_a_knnR2": 0.7664766676047533,
+   "linR2_from_appraisals": 0.5924879279587034,
+   "linR2_from_type": 0.5929143358798472,
+   "parallel_spread_deg": 44.82415313234577
+  },
+  {
+   "unexplained_by_appraisals_knn": 0.001741170883178711,
+   "g_beyond_appraisals_knnR2": 0.02579917924542785,
+   "astar_beyond_a_knnR2": 0.7674372878037347,
+   "linR2_from_appraisals": 0.7682402585566004,
+   "linR2_from_type": 0.7655755398590518,
+   "parallel_spread_deg": 3.11954896385655
+  },
+  {
+   "unexplained_by_appraisals_knn": 0.0016040802001953125,
+   "g_beyond_appraisals_knnR2": 0.03110692839713869,
+   "astar_beyond_a_knnR2": 0.7599017079552455,
+   "linR2_from_appraisals": 0.76758567191533,
+   "linR2_from_type": 0.7644143907709904,
+   "parallel_spread_deg": 3.463475868537646
+  }
+ ],
+ "G3": [
+  {
+   "unexplained_by_appraisals_knn": 0.0007578134536743164,
+   "g_beyond_appraisals_knnR2": -0.012523651591084262,
+   "astar_beyond_a_knnR2": 0.963413276993806,
+   "linR2_from_appraisals": 0.9969021624443286,
+   "linR2_from_type": 0.9563177114334844,
+   "parallel_spread_deg": 3.2764016710824353
+  },
+  {
+   "unexplained_by_appraisals_knn": 0.0007651448249816895,
+   "g_beyond_appraisals_knnR2": -0.007806923985647751,
+   "astar_beyond_a_knnR2": 0.9648139996560232,
+   "linR2_from_appraisals": 0.9975422067511407,
+   "linR2_from_type": 0.9567021833567373,
+   "parallel_spread_deg": 1.9841207157011775
+  },
+  {
+   "unexplained_by_appraisals_knn": 0.0008389949798583984,
+   "g_beyond_appraisals_knnR2": -0.020389239210882426,
+   "astar_beyond_a_knnR2": 0.9629882847253108,
+   "linR2_from_appraisals": 0.9977453495219855,
+   "linR2_from_type": 0.9563836286526894,
+   "parallel_spread_deg": 1.7707582655264678
+  },
+  {
+   "unexplained_by_appraisals_knn": 0.0007733702659606934,
+   "g_beyond_appraisals_knnR2": -0.013041635178875355,
+   "astar_beyond_a_knnR2": 0.9704049461984461,
+   "linR2_from_appraisals": 0.9983513238752555,
+   "linR2_from_type": 0.9564947323361086,
+   "parallel_spread_deg": 2.4853363727257864
+  },
+  {
+   "unexplained_by_appraisals_knn": 0.0007424354553222656,
+   "g_beyond_appraisals_knnR2": 0.0036956602058412225,
+   "astar_beyond_a_knnR2": 0.9662693277019585,
+   "linR2_from_appraisals": 0.9980277438659779,
+   "linR2_from_type": 0.960363499704754,
+   "parallel_spread_deg": 3.1787440683523673
+  }
+ ]
+}

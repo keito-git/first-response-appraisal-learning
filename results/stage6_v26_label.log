@@ -1,0 +1,55 @@
+{"cond": "L1", "sd": 1.0, "seed": 0, "bacc": 0.911, "probe": 0.902, "dp": 0.727, "coop": 0.998, "p_tense": 0.5, "app_err": 0.353, "used": true}
+{"cond": "L1", "sd": 1.0, "seed": 1, "bacc": 0.916, "probe": 0.897, "dp": 0.757, "coop": 0.998, "p_tense": 0.487, "app_err": 0.343, "used": true}
+{"cond": "L1", "sd": 1.0, "seed": 2, "bacc": 0.888, "probe": 0.871, "dp": 0.64, "coop": 0.999, "p_tense": 0.582, "app_err": 0.349, "used": true}
+{"cond": "L1", "sd": 1.0, "seed": 3, "bacc": 0.914, "probe": 0.894, "dp": 0.756, "coop": 0.996, "p_tense": 0.488, "app_err": 0.327, "used": true}
+{"cond": "L1", "sd": 1.0, "seed": 4, "bacc": 0.906, "probe": 0.89, "dp": 0.768, "coop": 0.998, "p_tense": 0.464, "app_err": 0.336, "used": true}
+{"cond": "L1", "sd": 1.0, "seed": 5, "bacc": 0.93, "probe": 0.901, "dp": 0.802, "coop": 0.994, "p_tense": 0.433, "app_err": 0.35, "used": true}
+{"cond": "L1", "sd": 1.0, "seed": 6, "bacc": 0.902, "probe": 0.891, "dp": 0.706, "coop": 0.998, "p_tense": 0.516, "app_err": 0.335, "used": true}
+{"cond": "L1", "sd": 1.0, "seed": 7, "bacc": 0.911, "probe": 0.893, "dp": 0.766, "coop": 0.997, "p_tense": 0.478, "app_err": 0.325, "used": true}
+{"cond": "L1", "sd": 1.0, "seed": 8, "bacc": 0.934, "probe": 0.89, "dp": 0.782, "coop": 0.991, "p_tense": 0.415, "app_err": 0.353, "used": true}
+{"cond": "L1", "sd": 1.0, "seed": 9, "bacc": 0.916, "probe": 0.894, "dp": 0.761, "coop": 0.997, "p_tense": 0.477, "app_err": 0.355, "used": true}
+{"cond": "L2", "sd": 2.0, "seed": 0, "bacc": 0.797, "probe": 0.776, "dp": 0.408, "coop": 0.998, "p_tense": 0.709, "app_err": 0.706, "used": true}
+{"cond": "L2", "sd": 2.0, "seed": 1, "bacc": 0.823, "probe": 0.795, "dp": 0.539, "coop": 0.994, "p_tense": 0.597, "app_err": 0.686, "used": true}
+{"cond": "L2", "sd": 2.0, "seed": 2, "bacc": 0.779, "probe": 0.736, "dp": 0.328, "coop": 0.998, "p_tense": 0.776, "app_err": 0.698, "used": true}
+{"cond": "L2", "sd": 2.0, "seed": 3, "bacc": 0.791, "probe": 0.737, "dp": 0.367, "coop": 0.998, "p_tense": 0.75, "app_err": 0.654, "used": true}
+{"cond": "L2", "sd": 2.0, "seed": 4, "bacc": 0.793, "probe": 0.755, "dp": 0.364, "coop": 0.998, "p_tense": 0.744, "app_err": 0.671, "used": true}
+{"cond": "L2", "sd": 2.0, "seed": 5, "bacc": 0.799, "probe": 0.784, "dp": 0.439, "coop": 0.998, "p_tense": 0.703, "app_err": 0.7, "used": true}
+{"cond": "L2", "sd": 2.0, "seed": 6, "bacc": 0.791, "probe": 0.744, "dp": 0.332, "coop": 1.0, "p_tense": 0.777, "app_err": 0.67, "used": true}
+{"cond": "L2", "sd": 2.0, "seed": 7, "bacc": 0.83, "probe": 0.781, "dp": 0.53, "coop": 0.992, "p_tense": 0.594, "app_err": 0.651, "used": true}
+{"cond": "L2", "sd": 2.0, "seed": 8, "bacc": 0.805, "probe": 0.768, "dp": 0.48, "coop": 0.994, "p_tense": 0.635, "app_err": 0.706, "used": true}
+{"cond": "L2", "sd": 2.0, "seed": 9, "bacc": 0.766, "probe": 0.746, "dp": 0.371, "coop": 0.999, "p_tense": 0.743, "app_err": 0.709, "used": true}
+{"cond": "L3", "sd": 3.0, "seed": 0, "bacc": 0.711, "probe": 0.663, "dp": 0.208, "coop": 0.998, "p_tense": 0.843, "app_err": 1.06, "used": true}
+{"cond": "L3", "sd": 3.0, "seed": 1, "bacc": 0.761, "probe": 0.705, "dp": 0.378, "coop": 0.991, "p_tense": 0.669, "app_err": 1.029, "used": true}
+{"cond": "L3", "sd": 3.0, "seed": 2, "bacc": 0.71, "probe": 0.638, "dp": 0.155, "coop": 0.998, "p_tense": 0.88, "app_err": 1.047, "used": true}
+{"cond": "L3", "sd": 3.0, "seed": 3, "bacc": 0.738, "probe": 0.632, "dp": 0.169, "coop": 0.999, "p_tense": 0.882, "app_err": 0.982, "used": true}
+{"cond": "L3", "sd": 3.0, "seed": 4, "bacc": 0.739, "probe": 0.671, "dp": 0.209, "coop": 0.998, "p_tense": 0.837, "app_err": 1.007, "used": true}
+{"cond": "L3", "sd": 3.0, "seed": 5, "bacc": 0.702, "probe": 0.67, "dp": 0.171, "coop": 0.999, "p_tense": 0.879, "app_err": 1.05, "used": true}
+{"cond": "L3", "sd": 3.0, "seed": 6, "bacc": 0.718, "probe": 0.645, "dp": 0.154, "coop": 1.0, "p_tense": 0.894, "app_err": 1.004, "used": true}
+{"cond": "L3", "sd": 3.0, "seed": 7, "bacc": 0.656, "probe": 0.532, "dp": 0.012, "coop": 1.0, "p_tense": 0.991, "app_err": 0.976, "used": false}
+{"cond": "L3", "sd": 3.0, "seed": 8, "bacc": 0.676, "probe": 0.648, "dp": 0.178, "coop": 0.998, "p_tense": 0.87, "app_err": 1.06, "used": true}
+{"cond": "L3", "sd": 3.0, "seed": 9, "bacc": 0.687, "probe": 0.511, "dp": 0.0, "coop": 1.0, "p_tense": 1.0, "app_err": 1.064, "used": false}
+{"cond": "L4", "sd": 4.0, "seed": 0, "bacc": 0.568, "probe": 0.495, "dp": 0.0, "coop": 1.0, "p_tense": 1.0, "app_err": 1.413, "used": false}
+{"cond": "L4", "sd": 4.0, "seed": 1, "bacc": 0.67, "probe": 0.501, "dp": -0.0, "coop": 1.0, "p_tense": 1.0, "app_err": 1.372, "used": false}
+{"cond": "L4", "sd": 4.0, "seed": 2, "bacc": 0.663, "probe": 0.557, "dp": 0.014, "coop": 1.0, "p_tense": 0.988, "app_err": 1.396, "used": false}
+{"cond": "L4", "sd": 4.0, "seed": 3, "bacc": 0.687, "probe": 0.49, "dp": 0.0, "coop": 1.0, "p_tense": 1.0, "app_err": 1.309, "used": false}
+{"cond": "L4", "sd": 4.0, "seed": 4, "bacc": 0.681, "probe": 0.55, "dp": 0.0, "coop": 1.0, "p_tense": 1.0, "app_err": 1.342, "used": false}
+{"cond": "L4", "sd": 4.0, "seed": 5, "bacc": 0.567, "probe": 0.522, "dp": 0.0, "coop": 1.0, "p_tense": 1.0, "app_err": 1.401, "used": false}
+{"cond": "L4", "sd": 4.0, "seed": 6, "bacc": 0.682, "probe": 0.614, "dp": 0.108, "coop": 1.0, "p_tense": 0.922, "app_err": 1.339, "used": true}
+{"cond": "L4", "sd": 4.0, "seed": 7, "bacc": 0.657, "probe": 0.514, "dp": 0.0, "coop": 1.0, "p_tense": 1.0, "app_err": 1.302, "used": false}
+{"cond": "L4", "sd": 4.0, "seed": 8, "bacc": 0.657, "probe": 0.515, "dp": 0.0, "coop": 1.0, "p_tense": 1.0, "app_err": 1.413, "used": false}
+{"cond": "L4", "sd": 4.0, "seed": 9, "bacc": 0.647, "probe": 0.522, "dp": 0.0, "coop": 1.0, "p_tense": 1.0, "app_err": 1.419, "used": false}
+{"cond": "L5", "sd": 5.0, "seed": 0, "bacc": 0.588, "probe": 0.575, "dp": 0.0, "coop": 1.0, "p_tense": 1.0, "app_err": 1.766, "used": false}
+{"cond": "L5", "sd": 5.0, "seed": 1, "bacc": 0.647, "probe": 0.599, "dp": 0.127, "coop": 0.997, "p_tense": 0.885, "app_err": 1.715, "used": true}
+{"cond": "L5", "sd": 5.0, "seed": 2, "bacc": 0.63, "probe": 0.523, "dp": -0.0, "coop": 1.0, "p_tense": 1.0, "app_err": 1.745, "used": false}
+{"cond": "L5", "sd": 5.0, "seed": 3, "bacc": 0.567, "probe": 0.488, "dp": -0.0, "coop": 1.0, "p_tense": 1.0, "app_err": 1.636, "used": false}
+{"cond": "L5", "sd": 5.0, "seed": 4, "bacc": 0.656, "probe": 0.538, "dp": 0.0, "coop": 1.0, "p_tense": 1.0, "app_err": 1.678, "used": false}
+{"cond": "L5", "sd": 5.0, "seed": 5, "bacc": 0.636, "probe": 0.493, "dp": 0.0, "coop": 1.0, "p_tense": 1.0, "app_err": 1.751, "used": false}
+{"cond": "L5", "sd": 5.0, "seed": 6, "bacc": 0.654, "probe": 0.545, "dp": 0.01, "coop": 1.0, "p_tense": 0.994, "app_err": 1.674, "used": false}
+{"cond": "L5", "sd": 5.0, "seed": 7, "bacc": 0.628, "probe": 0.489, "dp": -0.0, "coop": 1.0, "p_tense": 1.0, "app_err": 1.627, "used": false}
+{"cond": "L5", "sd": 5.0, "seed": 8, "bacc": 0.618, "probe": 0.52, "dp": 0.0, "coop": 1.0, "p_tense": 1.0, "app_err": 1.766, "used": false}
+{"cond": "L5", "sd": 5.0, "seed": 9, "bacc": 0.531, "probe": 0.523, "dp": 0.0, "coop": 1.0, "p_tense": 1.0, "app_err": 1.774, "used": false}
+L1 dp_med 0.759 used 10 coop_min 0.991
+L2 dp_med 0.39 used 10 coop_min 0.992
+L3 dp_med 0.17 used 8 coop_min 0.991
+L4 dp_med 0.0 used 1 coop_min 1.0
+L5 dp_med 0.0 used 1 coop_min 0.997

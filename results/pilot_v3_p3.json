@@ -1,0 +1,113 @@
+{
+ "no communication": [
+  {
+   "R (experienced)": 0.9557950507267041,
+   "r(D|C,Sp=0) (experienced)": 0.9941338403201996,
+   "r(D|C,Sp=2) (unexperienced, raw)": 0.9804437846002794,
+   "unexperienced beyond experienced (residual)": 0.0005382392457226493,
+   "resid_var_share": 0.009413077197607084
+  },
+  {
+   "R (experienced)": 0.9000669443807432,
+   "r(D|C,Sp=0) (experienced)": 0.9961674538220852,
+   "r(D|C,Sp=2) (unexperienced, raw)": 0.9812559109353873,
+   "unexperienced beyond experienced (residual)": -0.0017912684616708141,
+   "resid_var_share": 0.009438570235550763
+  },
+  {
+   "R (experienced)": 0.2817016046990187,
+   "r(D|C,Sp=0) (experienced)": 0.9910670936054389,
+   "r(D|C,Sp=2) (unexperienced, raw)": 0.9754965100546688,
+   "unexperienced beyond experienced (residual)": -0.0015725177023879322,
+   "resid_var_share": 0.0100437094196631
+  },
+  {
+   "R (experienced)": 0.9513678568278167,
+   "r(D|C,Sp=0) (experienced)": 0.9935212838291783,
+   "r(D|C,Sp=2) (unexperienced, raw)": 0.9797495628742782,
+   "unexperienced beyond experienced (residual)": -0.0007383468432399009,
+   "resid_var_share": 0.009787360203219955
+  },
+  {
+   "R (experienced)": 0.9790983229465514,
+   "r(D|C,Sp=0) (experienced)": 0.996804978128137,
+   "r(D|C,Sp=2) (unexperienced, raw)": 0.9818836705404521,
+   "unexperienced beyond experienced (residual)": -0.0035190855963675993,
+   "resid_var_share": 0.009594674316841235
+  }
+ ],
+ "(i) new q": [
+  {
+   "R (experienced)": 0.9360109157872663,
+   "r(D|C,Sp=0) (experienced)": 0.9262568074963131,
+   "r(D|C,Sp=2) (unexperienced, raw)": 0.8974970704600136,
+   "unexperienced beyond experienced (residual)": 0.00018309855815552557,
+   "resid_var_share": 0.009413077197607084
+  },
+  {
+   "R (experienced)": 0.8962841327605405,
+   "r(D|C,Sp=0) (experienced)": 0.9444908511026956,
+   "r(D|C,Sp=2) (unexperienced, raw)": 0.9155190973566192,
+   "unexperienced beyond experienced (residual)": -0.0016735383530797955,
+   "resid_var_share": 0.009438570235550763
+  },
+  {
+   "R (experienced)": 0.48775391624372844,
+   "r(D|C,Sp=0) (experienced)": 0.9506213446818922,
+   "r(D|C,Sp=2) (unexperienced, raw)": 0.9230834799173844,
+   "unexperienced beyond experienced (residual)": -0.0019116546667723889,
+   "resid_var_share": 0.0100437094196631
+  },
+  {
+   "R (experienced)": 0.9421948721261575,
+   "r(D|C,Sp=0) (experienced)": 0.9248451721595583,
+   "r(D|C,Sp=2) (unexperienced, raw)": 0.8964167488949746,
+   "unexperienced beyond experienced (residual)": -0.0007830318738238695,
+   "resid_var_share": 0.009787360203219955
+  },
+  {
+   "R (experienced)": 0.9715334759524783,
+   "r(D|C,Sp=0) (experienced)": 0.9295085578908129,
+   "r(D|C,Sp=2) (unexperienced, raw)": 0.8985918517833301,
+   "unexperienced beyond experienced (residual)": -0.0037133262557030645,
+   "resid_var_share": 0.009594674316841235
+  }
+ ],
+ "(ii) new q and Sp": [
+  {
+   "R (experienced)": 0.8988841082617844,
+   "r(D|C,Sp=0) (experienced)": 0.9669464607471945,
+   "r(D|C,Sp=2) (unexperienced, raw)": 0.9494810174977829,
+   "unexperienced beyond experienced (residual)": 0.08899044565667576,
+   "resid_var_share": 0.009413077197607084
+  },
+  {
+   "R (experienced)": 0.8714230819346211,
+   "r(D|C,Sp=0) (experienced)": 0.9697228954692149,
+   "r(D|C,Sp=2) (unexperienced, raw)": 0.950820817000128,
+   "unexperienced beyond experienced (residual)": 0.022321586395962247,
+   "resid_var_share": 0.009438570235550763
+  },
+  {
+   "R (experienced)": 0.5046802613542736,
+   "r(D|C,Sp=0) (experienced)": 0.96711539879568,
+   "r(D|C,Sp=2) (unexperienced, raw)": 0.9510328092608147,
+   "unexperienced beyond experienced (residual)": 0.01666154523356911,
+   "resid_var_share": 0.0100437094196631
+  },
+  {
+   "R (experienced)": 0.693711673668261,
+   "r(D|C,Sp=0) (experienced)": 0.9440648945269698,
+   "r(D|C,Sp=2) (unexperienced, raw)": 0.926262701393911,
+   "unexperienced beyond experienced (residual)": 0.1196580133328721,
+   "resid_var_share": 0.009787360203219955
+  },
+  {
+   "R (experienced)": 0.9513734786957286,
+   "r(D|C,Sp=0) (experienced)": 0.9552921816843518,
+   "r(D|C,Sp=2) (unexperienced, raw)": 0.9399081885402818,
+   "unexperienced beyond experienced (residual)": 0.13666601021146307,
+   "resid_var_share": 0.009594674316841235
+  }
+ ]
+}

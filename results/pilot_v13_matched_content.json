@@ -1,0 +1,84 @@
+{
+ "G2w": [
+  {
+   "linR2min_from_appraisals": 0.988177549752448,
+   "linR2min_from_type": 0.8679040521680746,
+   "g_beyond_appraisals_knnR2": -0.017279904537797375,
+   "max_beyond_min_knnR2": 0.9674467448828186,
+   "min_from_msg_knnR2": 0.9989218384310755,
+   "parallel_spread_deg": 0.1837973201933957
+  },
+  {
+   "linR2min_from_appraisals": 0.9895044870293145,
+   "linR2min_from_type": 0.8627820252819842,
+   "g_beyond_appraisals_knnR2": -0.011835882104291873,
+   "max_beyond_min_knnR2": 0.9665699083327891,
+   "min_from_msg_knnR2": 0.9986889060549813,
+   "parallel_spread_deg": 1.0021301436283991
+  },
+  {
+   "linR2min_from_appraisals": 0.9869998438465605,
+   "linR2min_from_type": 0.8610041060523763,
+   "g_beyond_appraisals_knnR2": -0.00930685163684708,
+   "max_beyond_min_knnR2": 0.9688936661320647,
+   "min_from_msg_knnR2": 0.9987978351665497,
+   "parallel_spread_deg": 0.7520852341470915
+  },
+  {
+   "linR2min_from_appraisals": 0.9867464412439544,
+   "linR2min_from_type": 0.8282485182482932,
+   "g_beyond_appraisals_knnR2": -0.006343876364482748,
+   "max_beyond_min_knnR2": 0.9656890510598792,
+   "min_from_msg_knnR2": 0.9985105753113387,
+   "parallel_spread_deg": 1.0220409509147539
+  },
+  {
+   "linR2min_from_appraisals": 0.9913061742133814,
+   "linR2min_from_type": 0.8561747531341183,
+   "g_beyond_appraisals_knnR2": -0.021199415041605274,
+   "max_beyond_min_knnR2": 0.9670746989873029,
+   "min_from_msg_knnR2": 0.998848572502099,
+   "parallel_spread_deg": 0.5685563697971672
+  },
+  {
+   "linR2min_from_appraisals": 0.9873570107554474,
+   "linR2min_from_type": 0.8563675824260195,
+   "g_beyond_appraisals_knnR2": -0.010990848503459771,
+   "max_beyond_min_knnR2": 0.9649952368529994,
+   "min_from_msg_knnR2": 0.998914152569744,
+   "parallel_spread_deg": 0.7797245268054411
+  },
+  {
+   "linR2min_from_appraisals": 0.9874982538399216,
+   "linR2min_from_type": 0.847911694592041,
+   "g_beyond_appraisals_knnR2": -0.00884025649272413,
+   "max_beyond_min_knnR2": 0.9637074497836922,
+   "min_from_msg_knnR2": 0.9987932955934092,
+   "parallel_spread_deg": 0.27289471083751005
+  },
+  {
+   "linR2min_from_appraisals": 0.9903089994678906,
+   "linR2min_from_type": 0.8660206213381312,
+   "g_beyond_appraisals_knnR2": -0.010992152813980693,
+   "max_beyond_min_knnR2": 0.9692070990557397,
+   "min_from_msg_knnR2": 0.9989394814637753,
+   "parallel_spread_deg": 0.6906483405484135
+  },
+  {
+   "linR2min_from_appraisals": 0.9890593807653205,
+   "linR2min_from_type": 0.8557645907558398,
+   "g_beyond_appraisals_knnR2": -0.011562351230161916,
+   "max_beyond_min_knnR2": 0.9678790434836064,
+   "min_from_msg_knnR2": 0.9983013920725289,
+   "parallel_spread_deg": 0.28730864314519733
+  },
+  {
+   "linR2min_from_appraisals": 0.987796188482575,
+   "linR2min_from_type": 0.8470461428984226,
+   "g_beyond_appraisals_knnR2": -0.019692596811661245,
+   "max_beyond_min_knnR2": 0.9642964720098934,
+   "min_from_msg_knnR2": 0.9984700373318113,
+   "parallel_spread_deg": 0.4751519446892729
+  }
+ ]
+}

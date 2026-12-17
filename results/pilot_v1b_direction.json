@@ -1,0 +1,106 @@
+{
+ "(i) q only k=1": [
+  {
+   "acc_Sp=0.0": 0.9888,
+   "acc_Sp=2.0": 0.75555,
+   "acc_Sp=4.0": 0.20535,
+   "R2_b_resid_given_a_from_m": 0.02805328442997712,
+   "R2_a_resid_given_b_from_m": 0.023134722121421314,
+   "angle_deg": -47.756977175159676,
+   "linR2_m_from_ab": 0.8337455973399832
+  },
+  {
+   "acc_Sp=0.0": 0.9893,
+   "acc_Sp=2.0": 0.7856,
+   "acc_Sp=4.0": 0.25625,
+   "R2_b_resid_given_a_from_m": 0.027463150379596568,
+   "R2_a_resid_given_b_from_m": 0.021747948759169522,
+   "angle_deg": -48.33458866830404,
+   "linR2_m_from_ab": 0.8210735682519484
+  },
+  {
+   "acc_Sp=0.0": 0.99005,
+   "acc_Sp=2.0": 0.7646,
+   "acc_Sp=4.0": 0.2167,
+   "R2_b_resid_given_a_from_m": 0.02411090532154425,
+   "R2_a_resid_given_b_from_m": 0.025361990652303046,
+   "angle_deg": -44.275466308760365,
+   "linR2_m_from_ab": 0.8181438380081398
+  }
+ ],
+ "(i) q only k=2": [
+  {
+   "acc_Sp=0.0": 0.9892,
+   "acc_Sp=2.0": 0.7564,
+   "acc_Sp=4.0": 0.218,
+   "R2_b_resid_given_a_from_m": 0.02948958305207039,
+   "R2_a_resid_given_b_from_m": 0.020716817441654323
+  },
+  {
+   "acc_Sp=0.0": 0.99395,
+   "acc_Sp=2.0": 0.72015,
+   "acc_Sp=4.0": 0.16285,
+   "R2_b_resid_given_a_from_m": 0.029251928889318934,
+   "R2_a_resid_given_b_from_m": 0.03537865185211686
+  },
+  {
+   "acc_Sp=0.0": 0.9935,
+   "acc_Sp=2.0": 0.7728,
+   "acc_Sp=4.0": 0.2315,
+   "R2_b_resid_given_a_from_m": 0.02256451435232032,
+   "R2_a_resid_given_b_from_m": 0.03581580941091078
+  }
+ ],
+ "(ii) q and Sp k=1": [
+  {
+   "acc_Sp=0.0": 0.981,
+   "acc_Sp=2.0": 0.9535,
+   "acc_Sp=4.0": 0.87065,
+   "R2_b_resid_given_a_from_m": 0.006122339221918738,
+   "R2_a_resid_given_b_from_m": 0.15843556598452857,
+   "angle_deg": 11.121220125325396,
+   "linR2_m_from_ab": 0.9137176991232517
+  },
+  {
+   "acc_Sp=0.0": 0.98105,
+   "acc_Sp=2.0": 0.94325,
+   "acc_Sp=4.0": 0.8666,
+   "R2_b_resid_given_a_from_m": 0.005658827193827043,
+   "R2_a_resid_given_b_from_m": 0.15590896160022005,
+   "angle_deg": 10.786407350555377,
+   "linR2_m_from_ab": 0.913316585841012
+  },
+  {
+   "acc_Sp=0.0": 0.9815,
+   "acc_Sp=2.0": 0.94615,
+   "acc_Sp=4.0": 0.89365,
+   "R2_b_resid_given_a_from_m": 0.008289270250500413,
+   "R2_a_resid_given_b_from_m": 0.169287977687545,
+   "angle_deg": 12.477434875131028,
+   "linR2_m_from_ab": 0.9141273261737428
+  }
+ ],
+ "(ii) q and Sp k=2": [
+  {
+   "acc_Sp=0.0": 0.98925,
+   "acc_Sp=2.0": 0.94765,
+   "acc_Sp=4.0": 0.8786,
+   "R2_b_resid_given_a_from_m": 0.01383391142673529,
+   "R2_a_resid_given_b_from_m": 0.14863050857280236
+  },
+  {
+   "acc_Sp=0.0": 0.9896,
+   "acc_Sp=2.0": 0.9532,
+   "acc_Sp=4.0": 0.90145,
+   "R2_b_resid_given_a_from_m": 0.13480412003061404,
+   "R2_a_resid_given_b_from_m": 0.21834220648027336
+  },
+  {
+   "acc_Sp=0.0": 0.98865,
+   "acc_Sp=2.0": 0.94865,
+   "acc_Sp=4.0": 0.9061,
+   "R2_b_resid_given_a_from_m": 0.02045014964466252,
+   "R2_a_resid_given_b_from_m": 0.1590022718205597
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "behavior only / experienced appraisals": {
+  "new_q": 0.5485,
+  "new_q_and_new_Sp": 0.8104
+ },
+ "preference g": {
+  "new_q": 0.1783,
+  "new_q_and_new_Sp": 0.5579
+ },
+ "intent at q0 (logit Q(C)-Q(D))": {
+  "new_q": 0.0,
+  "new_q_and_new_Sp": 0.2051
+ },
+ "anticipated appraisal of avoided action Q_q0(D)": {
+  "new_q": 0.1697,
+  "new_q_and_new_Sp": 0.4769
+ },
+ "anticipated appraisals of both actions": {
+  "new_q": 0.0014,
+  "new_q_and_new_Sp": 0.122
+ },
+ "event appraisals r(D|C,Sp=0), r(C|C)": {
+  "new_q": 0.0014,
+  "new_q_and_new_Sp": 0.122
+ },
+ "event appraisals + r(D|C,Sp=2)": {
+  "new_q": 0.0029,
+  "new_q_and_new_Sp": 0.0125
+ },
+ "full type (g,T,R)": {
+  "new_q": 0.0091,
+  "new_q_and_new_Sp": 0.0319
+ }
+}

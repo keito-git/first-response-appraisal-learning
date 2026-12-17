@@ -1,0 +1,5 @@
+no communication {'lin_R': (0.976, 0.005), 'lin_r0': (0.979, 0.003), 'lin_g': (0.935, 0.008), 'lin_r2': (0.975, 0.004), 'lin_resid': (0.285, 0.061), 'lin_dec_Sp4': (0.95, 0.007), 'lin_resid_from_exp_only': (-0.001, 0.001)}
+(i) new q {'lin_R': (0.982, 0.003), 'lin_r0': (0.984, 0.002), 'lin_g': (0.941, 0.006), 'lin_r2': (0.978, 0.003), 'lin_resid': (0.202, 0.022), 'lin_dec_Sp4': (0.953, 0.006), 'lin_resid_from_exp_only': (-0.001, 0.001)}
+(ii) new q and Sp {'lin_R': (0.982, 0.002), 'lin_r0': (0.982, 0.003), 'lin_g': (0.941, 0.004), 'lin_r2': (0.979, 0.004), 'lin_resid': (0.294, 0.05), 'lin_dec_Sp4': (0.96, 0.003), 'lin_resid_from_exp_only': (-0.001, 0.001)}
+(ii) no reward loss {'lin_R': (0.88, 0.087), 'lin_r0': (0.85, 0.121), 'lin_g': (0.813, 0.109), 'lin_r2': (0.844, 0.123), 'lin_resid': (0.172, 0.063), 'lin_dec_Sp4': (0.808, 0.141), 'lin_resid_from_exp_only': (-0.001, 0.001)}
+DONE

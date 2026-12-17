@@ -1,0 +1,4 @@
+no communication {'R (experienced)': 0.814, 'r(D|C,Sp=0) (experienced)': 0.994, 'r(D|C,Sp=2) (unexperienced, raw)': 0.98, 'unexperienced beyond experienced (residual)': -0.001, 'resid_var_share': 0.01} sd(resid) 0.001
+(i) new q {'R (experienced)': 0.847, 'r(D|C,Sp=0) (experienced)': 0.935, 'r(D|C,Sp=2) (unexperienced, raw)': 0.906, 'unexperienced beyond experienced (residual)': -0.002, 'resid_var_share': 0.01} sd(resid) 0.001
+(ii) new q and Sp {'R (experienced)': 0.784, 'r(D|C,Sp=0) (experienced)': 0.961, 'r(D|C,Sp=2) (unexperienced, raw)': 0.944, 'unexperienced beyond experienced (residual)': 0.077, 'resid_var_share': 0.01} sd(resid) 0.049
+DONE

@@ -1,0 +1,4 @@
+no communication {'resid_from_z': (-0.055, 0.007), 'resid_from_z_and_exp': (-0.073, 0.006), 'resid_from_exp_only': (-0.009, 0.004)}
+(i) new q {'resid_from_z': (-0.052, 0.007), 'resid_from_z_and_exp': (-0.065, 0.005), 'resid_from_exp_only': (-0.009, 0.004)}
+(ii) new q and Sp {'resid_from_z': (0.435, 0.103), 'resid_from_z_and_exp': (0.58, 0.031), 'resid_from_exp_only': (-0.009, 0.004)}
+DONE

@@ -1,0 +1,6 @@
+appraisal (a, b) 0.05 1.0
+projective (a, b)/(1 + 2 b~) 19.04 0.9226
+nonlinear (a + 3b^2, exp b) 2.1 0.9197
+learned (i) q only spread [75.59, 33.2, 36.21, 29.29, 35.74] affinity [0.318, 0.285, 0.25, 0.268, 0.236]
+learned (ii) q and Sp spread [17.22, 10.23, 14.19, 15.01, 9.62] affinity [0.75, 0.684, 0.725, 0.741, 0.612]
+DONE

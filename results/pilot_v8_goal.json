@@ -1,0 +1,134 @@
+{
+ "gauss/estimate": [
+  {
+   "linear_R2": 0.9995997196833033,
+   "slope_ratio_near_over_far": 0.9186503291130066
+  },
+  {
+   "linear_R2": 0.9998776880898651,
+   "slope_ratio_near_over_far": 0.9989327192306519
+  },
+  {
+   "linear_R2": 0.9998820204688458,
+   "slope_ratio_near_over_far": 0.9853936433792114
+  },
+  {
+   "linear_R2": 0.9998888055017197,
+   "slope_ratio_near_over_far": 0.988328218460083
+  },
+  {
+   "linear_R2": 0.9999228780042142,
+   "slope_ratio_near_over_far": 0.979852020740509
+  }
+ ],
+ "gauss/threshold5": [
+  {
+   "linear_R2": 0.9221461717712269,
+   "slope_ratio_near_over_far": 4.420599937438965
+  },
+  {
+   "linear_R2": 0.9230362908202685,
+   "slope_ratio_near_over_far": 4.232891082763672
+  },
+  {
+   "linear_R2": 0.9242780880385331,
+   "slope_ratio_near_over_far": 4.6692280769348145
+  },
+  {
+   "linear_R2": 0.924662466899705,
+   "slope_ratio_near_over_far": 4.214210033416748
+  },
+  {
+   "linear_R2": 0.9262756577202835,
+   "slope_ratio_near_over_far": 4.327015399932861
+  }
+ ],
+ "gauss/threshold1": [
+  {
+   "linear_R2": 0.6216543659254375,
+   "slope_ratio_near_over_far": 6865.10791015625
+  },
+  {
+   "linear_R2": 0.621079561794011,
+   "slope_ratio_near_over_far": 1345.7415771484375
+  },
+  {
+   "linear_R2": 0.6169585445921965,
+   "slope_ratio_near_over_far": 394.8922424316406
+  },
+  {
+   "linear_R2": 0.631896485220411,
+   "slope_ratio_near_over_far": 1559.585205078125
+  },
+  {
+   "linear_R2": 0.5973133887327944,
+   "slope_ratio_near_over_far": 3750.4228515625
+  }
+ ],
+ "unif/estimate": [
+  {
+   "linear_R2": 0.9990027977585738,
+   "slope_ratio_near_over_far": 0.893085241317749
+  },
+  {
+   "linear_R2": 0.9994835281634193,
+   "slope_ratio_near_over_far": 0.8924787044525146
+  },
+  {
+   "linear_R2": 0.9994064324726635,
+   "slope_ratio_near_over_far": 0.8982768654823303
+  },
+  {
+   "linear_R2": 0.99876227921102,
+   "slope_ratio_near_over_far": 0.8401438593864441
+  },
+  {
+   "linear_R2": 0.9992164886812057,
+   "slope_ratio_near_over_far": 0.8969014883041382
+  }
+ ],
+ "unif/threshold5": [
+  {
+   "linear_R2": 0.9698162763404504,
+   "slope_ratio_near_over_far": 1.679179310798645
+  },
+  {
+   "linear_R2": 0.9728859747645443,
+   "slope_ratio_near_over_far": 1.5546358823776245
+  },
+  {
+   "linear_R2": 0.9702692579139534,
+   "slope_ratio_near_over_far": 1.5808414220809937
+  },
+  {
+   "linear_R2": 0.9719248231917785,
+   "slope_ratio_near_over_far": 1.4964057207107544
+  },
+  {
+   "linear_R2": 0.9709714029234671,
+   "slope_ratio_near_over_far": 1.6526076793670654
+  }
+ ],
+ "unif/threshold1": [
+  {
+   "linear_R2": 0.7538911195938698,
+   "slope_ratio_near_over_far": 4432.50732421875
+  },
+  {
+   "linear_R2": 0.731699086008872,
+   "slope_ratio_near_over_far": 207.00128173828125
+  },
+  {
+   "linear_R2": 0.7299664322941427,
+   "slope_ratio_near_over_far": 738.056640625
+  },
+  {
+   "linear_R2": 0.7254340368723732,
+   "slope_ratio_near_over_far": 835.0401611328125
+  },
+  {
+   "linear_R2": 0.7116934836081931,
+   "slope_ratio_near_over_far": 1197.989501953125
+  }
+ ]
+}

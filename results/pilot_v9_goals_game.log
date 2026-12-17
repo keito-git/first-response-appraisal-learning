@@ -1,0 +1,5 @@
+corr(a, a*) among cooperators 0.775
+G1 {'unexplained_by_appraisals_knn': (0.008, 0.003), 'g_beyond_appraisals_knnR2': (0.109, 0.034), 'astar_beyond_a_knnR2': (0.107, 0.066), 'linR2_from_appraisals': (0.36, 0.122), 'linR2_from_type': (0.359, 0.118), 'parallel_spread_deg': (18.964, 8.048)}
+G2 {'unexplained_by_appraisals_knn': (0.002, 0.001), 'g_beyond_appraisals_knnR2': (0.031, 0.021), 'astar_beyond_a_knnR2': (0.771, 0.016), 'linR2_from_appraisals': (0.714, 0.071), 'linR2_from_type': (0.712, 0.07), 'parallel_spread_deg': (12.798, 16.406)}
+G3 {'unexplained_by_appraisals_knn': (0.001, 0.0), 'g_beyond_appraisals_knnR2': (-0.01, 0.008), 'astar_beyond_a_knnR2': (0.966, 0.003), 'linR2_from_appraisals': (0.998, 0.0), 'linR2_from_type': (0.957, 0.002), 'parallel_spread_deg': (2.539, 0.609)}
+DONE

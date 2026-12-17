@@ -1,0 +1,38 @@
+{
+ "behavior only / experienced appraisals of cooperators": {
+  "new_q": 0.888,
+  "new_q_and_new_Sp": 0.846
+ },
+ "intent at q0 (deterministic action)": {
+  "new_q": 0.888,
+  "new_q_and_new_Sp": 0.846
+ },
+ "intent at q0 (softmax logit Q(C)-Q(D))": {
+  "new_q": 1.0,
+  "new_q_and_new_Sp": 0.981
+ },
+ "preference g": {
+  "new_q": 0.974,
+  "new_q_and_new_Sp": 0.934
+ },
+ "anticipated appraisal of avoided action Q_q0(D)": {
+  "new_q": 0.974,
+  "new_q_and_new_Sp": 0.942
+ },
+ "anticipated appraisals of both actions (Q_q0(C), Q_q0(D))": {
+  "new_q": 0.998,
+  "new_q_and_new_Sp": 0.989
+ },
+ "event appraisals r(D|C,Sp=0), r(C|C)": {
+  "new_q": 0.998,
+  "new_q_and_new_Sp": 0.989
+ },
+ "event appraisals r(D|C,Sp=0), r(D|C,Sp=2), r(C|C)": {
+  "new_q": 0.996,
+  "new_q_and_new_Sp": 0.992
+ },
+ "full type (g, T, R)": {
+  "new_q": 0.996,
+  "new_q_and_new_Sp": 0.992
+ }
+}

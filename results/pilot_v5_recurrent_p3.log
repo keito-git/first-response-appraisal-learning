@@ -1,0 +1,5 @@
+no communication {'R_from_h': (0.986, 0.001), 'r0_from_h': (0.986, 0.001), 'resid_from_h': (0.863, 0.024), 'resid_from_h_and_exp': (0.861, 0.021), 'resid_from_exp_only': (-0.007, 0.003), 'resid_ceiling_from_T_R_r0': (0.975, 0.001), 'resid_var_share': (0.007, 0.0)}
+(i) new q {'R_from_h': (0.986, 0.001), 'r0_from_h': (0.987, 0.001), 'resid_from_h': (0.853, 0.013), 'resid_from_h_and_exp': (0.853, 0.015), 'resid_from_exp_only': (-0.007, 0.003), 'resid_ceiling_from_T_R_r0': (0.975, 0.001), 'resid_var_share': (0.007, 0.0)}
+(ii) new q and Sp {'R_from_h': (0.987, 0.001), 'r0_from_h': (0.986, 0.001), 'resid_from_h': (0.877, 0.014), 'resid_from_h_and_exp': (0.876, 0.009), 'resid_from_exp_only': (-0.007, 0.003), 'resid_ceiling_from_T_R_r0': (0.975, 0.001), 'resid_var_share': (0.007, 0.0)}
+(ii) no reward loss {'R_from_h': (0.915, 0.069), 'r0_from_h': (0.894, 0.09), 'resid_from_h': (0.56, 0.251), 'resid_from_h_and_exp': (0.711, 0.121), 'resid_from_exp_only': (-0.007, 0.003), 'resid_ceiling_from_T_R_r0': (0.975, 0.001), 'resid_var_share': (0.007, 0.0)}
+DONE

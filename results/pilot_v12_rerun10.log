@@ -1,0 +1,5 @@
+G1 {'linR2min_from_appraisals': (0.133, 0.111, 0.17), 'linR2min_from_type': (0.171, 0.156, 0.212), 'g_beyond_appraisals_knnR2': (0.196, 0.16, 0.217), 'max_beyond_min_knnR2': (0.224, 0.211, 0.276), 'min_from_msg_knnR2': (0.805, 0.707, 0.914), 'parallel_spread_deg': (15.51, 13.369, 18.248)}
+G2 {'linR2min_from_appraisals': (0.591, 0.454, 0.628), 'linR2min_from_type': (0.599, 0.457, 0.634), 'g_beyond_appraisals_knnR2': (0.119, 0.092, 0.142), 'max_beyond_min_knnR2': (0.762, 0.712, 0.774), 'min_from_msg_knnR2': (0.688, 0.646, 0.699), 'parallel_spread_deg': (7.955, 5.553, 9.639)}
+G3 {'linR2min_from_appraisals': (0.994, 0.992, 0.994), 'linR2min_from_type': (0.85, 0.846, 0.853), 'g_beyond_appraisals_knnR2': (-0.009, -0.013, -0.008), 'max_beyond_min_knnR2': (0.967, 0.966, 0.969), 'min_from_msg_knnR2': (0.999, 0.999, 0.999), 'parallel_spread_deg': (0.906, 0.708, 1.022)}
+G3c {'linR2min_from_appraisals': (0.99, 0.987, 0.994), 'linR2min_from_type': (0.845, 0.84, 0.85), 'g_beyond_appraisals_knnR2': (-0.012, -0.015, -0.009), 'max_beyond_min_knnR2': (0.967, 0.966, 0.968), 'min_from_msg_knnR2': (0.999, 0.999, 0.999), 'parallel_spread_deg': (2.675, 1.546, 3.059)}
+DONE
