@@ -85,6 +85,8 @@ def simulate(snd, obs, n_ep, rng, iv, record=False, probe=False):
         p_sum[tense] += p[tense]
         p_cnt[tense] += 1
         p_env = np.full(n_ep, iv["p_fix"]) if "p_fix" in iv else p
+        if iv.get("withhold_default"):  # v31: environment withholds reassurance from senders at the default
+            p_env = np.where(qhat == 0.0, 0.0, p_env)
         reassure = rng.random(n_ep) < p_env
         defect = vuln & tense & ~reassure
         n_def += defect

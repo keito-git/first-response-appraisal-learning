@@ -11,6 +11,9 @@ A sender learns its appraisal of defection from its own outcomes and communicate
   - `stage5_v24_causal_branch.py` : branching interventions from saved training states.
   - `stage5_v25_learners.py` : other optimizers and the count-based observer with a fixed initial response `p0`.
   - `stage5_v30b_prevent_then_stop.py` : vicarious experience given from the start and then stopped.
+  - `stage5_v31_vicarious_taper.py` : network observer; vicarious experience stopped abruptly or gradually, with or without reassurance withheld at the default.
+  - `stage5_v31b_count_taper.py` : the same interventions with the count-based observer.
+  - `analysis_v31_review_checks.py` : per-class comparison with the Bayes-optimal observer, payoffs of the two patterns and the count-observer boundary.
   - `stage6_v26_label.py`, `stage6_v27_belief_code.py`, `stage6_v28_overlap.py` : noisy labels, observers with memory, overlapping evaluations.
   - `theory_v6_coupled_meanfield.py`, `theory_v7_vicarious_threshold.py` : mean-field share, value of information and Bayes-optimal observer.
   - `make_paper_figures.py` : result figures from the files in `results/`.

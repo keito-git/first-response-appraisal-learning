@@ -54,17 +54,17 @@ def fig_branches():
              ("B3r", "Exact appraisal,\nreinitialized observer"),
              ("B6o", "Vulnerable only,\nreset optimizer"),
              ("B6r", "Vulnerable only,\nreinitialized observer")]
-    rng = np.random.default_rng(0)
-    fig, ax = plt.subplots(figsize=(6.8, 2.6))
+    fig, ax = plt.subplots(figsize=(6.8, 2.7))
     for i, (key, _) in enumerate(order):
         on = np.array([r["on_dp"] for r in by[key]])
         off = np.array([r["off_dp"] for r in by[key]])
-        ax.scatter(i - 0.18 + jitter(len(on), rng, 0.07), on, s=10, color=PALETTE["blue_secondary"],
+        x0, x1 = i - 0.2, i + 0.2
+        for a, b in zip(on, off):  # one line per seed: with intervention -> after removal
+            ax.plot([x0, x1], [a, b], color="#B5B5B5", lw=0.6, zorder=2)
+        ax.scatter(np.full(len(on), x0), on, s=11, color=PALETTE["blue_secondary"],
                    label="With intervention" if i == 0 else None, zorder=3)
-        ax.scatter(i + 0.18 + jitter(len(off), rng, 0.07), off, s=10, color=PALETTE["red_strong"],
-                   marker="s", label="After removal" if i == 0 else None, zorder=3)
-        ax.hlines(np.median(on), i - 0.3, i - 0.06, color=PALETTE["blue_main"], lw=1.2)
-        ax.hlines(np.median(off), i + 0.06, i + 0.3, color=PALETTE["red_strong"], lw=1.2)
+        ax.scatter(np.full(len(off), x1), off, s=11, color=PALETTE["red_strong"], marker="s",
+                   label="After removal" if i == 0 else None, zorder=3)
     ax.axhline(0.1, color=PALETTE["neutral"], lw=0.8, ls="--", zorder=1)
     ax.set_xticks(range(len(order)))
     ax.set_xticklabels([lab for _, lab in order], rotation=35, ha="right", fontsize=7)

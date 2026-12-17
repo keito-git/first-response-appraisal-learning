@@ -1,0 +1,44 @@
+{"cond": "H0", "seed": 0, "end_p_default": 1.0, "post_p_default": 1.0, "end_coop": 1.0, "end_p_tense": 1.0, "end_dp": 0.0, "post_coop": 1.0, "post_p_tense": 1.0, "post_dp": -0.0}
+{"cond": "H0", "seed": 1, "end_p_default": 1.0, "post_p_default": 1.0, "end_coop": 1.0, "end_p_tense": 1.0, "end_dp": 0.0, "post_coop": 1.0, "post_p_tense": 1.0, "post_dp": 0.0}
+{"cond": "H0", "seed": 2, "end_p_default": 1.0, "post_p_default": 1.0, "end_coop": 1.0, "end_p_tense": 1.0, "end_dp": 0.0, "post_coop": 1.0, "post_p_tense": 1.0, "post_dp": 0.0}
+{"cond": "H0", "seed": 3, "end_p_default": 1.0, "post_p_default": 1.0, "end_coop": 1.0, "end_p_tense": 1.0, "end_dp": 0.0, "post_coop": 1.0, "post_p_tense": 1.0, "post_dp": 0.0}
+{"cond": "H0", "seed": 4, "end_p_default": 1.0, "post_p_default": 1.0, "end_coop": 1.0, "end_p_tense": 1.0, "end_dp": 0.0, "post_coop": 1.0, "post_p_tense": 1.0, "post_dp": 0.0}
+{"cond": "H0", "seed": 5, "end_p_default": 1.0, "post_p_default": 1.0, "end_coop": 1.0, "end_p_tense": 1.0, "end_dp": 0.0, "post_coop": 1.0, "post_p_tense": 1.0, "post_dp": 0.0}
+{"cond": "H0", "seed": 6, "end_p_default": 1.0, "post_p_default": 1.0, "end_coop": 1.0, "end_p_tense": 1.0, "end_dp": -0.0, "post_coop": 1.0, "post_p_tense": 1.0, "post_dp": 0.0}
+{"cond": "H0", "seed": 7, "end_p_default": 1.0, "post_p_default": 1.0, "end_coop": 1.0, "end_p_tense": 1.0, "end_dp": 0.0, "post_coop": 1.0, "post_p_tense": 1.0, "post_dp": 0.0}
+{"cond": "H0", "seed": 8, "end_p_default": 1.0, "post_p_default": 1.0, "end_coop": 1.0, "end_p_tense": 1.0, "end_dp": 0.0, "post_coop": 1.0, "post_p_tense": 1.0, "post_dp": -0.0}
+{"cond": "H0", "seed": 9, "end_p_default": 1.0, "post_p_default": 1.0, "end_coop": 1.0, "end_p_tense": 1.0, "end_dp": -0.0, "post_coop": 1.0, "post_p_tense": 1.0, "post_dp": 0.0}
+{"cond": "H1", "seed": 0, "end_p_default": 1.0, "post_p_default": 1.0, "end_coop": 1.0, "end_p_tense": 1.0, "end_dp": -0.0, "post_coop": 1.0, "post_p_tense": 1.0, "post_dp": 0.0}
+{"cond": "H1", "seed": 1, "end_p_default": 1.0, "post_p_default": 1.0, "end_coop": 1.0, "end_p_tense": 1.0, "end_dp": 0.0, "post_coop": 1.0, "post_p_tense": 1.0, "post_dp": 0.0}
+{"cond": "H1", "seed": 2, "end_p_default": 1.0, "post_p_default": 1.0, "end_coop": 1.0, "end_p_tense": 1.0, "end_dp": 0.0, "post_coop": 1.0, "post_p_tense": 1.0, "post_dp": 0.0}
+{"cond": "H1", "seed": 3, "end_p_default": 1.0, "post_p_default": 1.0, "end_coop": 1.0, "end_p_tense": 1.0, "end_dp": -0.0, "post_coop": 1.0, "post_p_tense": 1.0, "post_dp": -0.0}
+{"cond": "H1", "seed": 4, "end_p_default": 1.0, "post_p_default": 1.0, "end_coop": 1.0, "end_p_tense": 1.0, "end_dp": -0.0, "post_coop": 1.0, "post_p_tense": 1.0, "post_dp": -0.0}
+{"cond": "H1", "seed": 5, "end_p_default": 1.0, "post_p_default": 1.0, "end_coop": 1.0, "end_p_tense": 1.0, "end_dp": -0.0, "post_coop": 1.0, "post_p_tense": 1.0, "post_dp": 0.0}
+{"cond": "H1", "seed": 6, "end_p_default": 1.0, "post_p_default": 1.0, "end_coop": 1.0, "end_p_tense": 1.0, "end_dp": -0.0, "post_coop": 1.0, "post_p_tense": 1.0, "post_dp": 0.0}
+{"cond": "H1", "seed": 7, "end_p_default": 1.0, "post_p_default": 1.0, "end_coop": 1.0, "end_p_tense": 1.0, "end_dp": 0.0, "post_coop": 1.0, "post_p_tense": 1.0, "post_dp": 0.0}
+{"cond": "H1", "seed": 8, "end_p_default": 1.0, "post_p_default": 1.0, "end_coop": 1.0, "end_p_tense": 1.0, "end_dp": 0.0, "post_coop": 1.0, "post_p_tense": 1.0, "post_dp": -0.0}
+{"cond": "H1", "seed": 9, "end_p_default": 1.0, "post_p_default": 1.0, "end_coop": 1.0, "end_p_tense": 1.0, "end_dp": 0.0, "post_coop": 1.0, "post_p_tense": 1.0, "post_dp": 0.0}
+{"cond": "H2", "seed": 0, "end_p_default": 0.0954, "post_p_default": 0.0763, "end_coop": 0.9913, "end_p_tense": 0.3837, "end_dp": 0.8156, "post_coop": 0.9908, "post_p_tense": 0.3866, "post_dp": 0.8355}
+{"cond": "H2", "seed": 1, "end_p_default": 0.0829, "post_p_default": 0.0782, "end_coop": 0.991, "end_p_tense": 0.3825, "end_dp": 0.8268, "post_coop": 0.9912, "post_p_tense": 0.3691, "post_dp": 0.8321}
+{"cond": "H2", "seed": 2, "end_p_default": 0.0863, "post_p_default": 0.0752, "end_coop": 0.9911, "end_p_tense": 0.3835, "end_dp": 0.8249, "post_coop": 0.9908, "post_p_tense": 0.3852, "post_dp": 0.835}
+{"cond": "H2", "seed": 3, "end_p_default": 0.0806, "post_p_default": 0.0737, "end_coop": 0.9917, "end_p_tense": 0.3552, "end_dp": 0.8287, "post_coop": 0.9909, "post_p_tense": 0.3768, "post_dp": 0.8383}
+{"cond": "H2", "seed": 4, "end_p_default": 0.0864, "post_p_default": 0.06, "end_coop": 0.9906, "end_p_tense": 0.4007, "end_dp": 0.8264, "post_coop": 0.9906, "post_p_tense": 0.3837, "post_dp": 0.8512}
+{"cond": "H2", "seed": 5, "end_p_default": 0.0834, "post_p_default": 0.0845, "end_coop": 0.9909, "end_p_tense": 0.3892, "end_dp": 0.8283, "post_coop": 0.9912, "post_p_tense": 0.3798, "post_dp": 0.828}
+{"cond": "H2", "seed": 6, "end_p_default": 0.1045, "post_p_default": 0.0701, "end_coop": 0.991, "end_p_tense": 0.3982, "end_dp": 0.8052, "post_coop": 0.9909, "post_p_tense": 0.3762, "post_dp": 0.8401}
+{"cond": "H2", "seed": 7, "end_p_default": 0.1018, "post_p_default": 0.0693, "end_coop": 0.991, "end_p_tense": 0.3969, "end_dp": 0.8089, "post_coop": 0.9912, "post_p_tense": 0.3627, "post_dp": 0.8425}
+{"cond": "H2", "seed": 8, "end_p_default": 0.1033, "post_p_default": 0.0683, "end_coop": 0.991, "end_p_tense": 0.396, "end_dp": 0.8076, "post_coop": 0.9909, "post_p_tense": 0.3733, "post_dp": 0.8413}
+{"cond": "H2", "seed": 9, "end_p_default": 0.082, "post_p_default": 0.0832, "end_coop": 0.9912, "end_p_tense": 0.3782, "end_dp": 0.8289, "post_coop": 0.9908, "post_p_tense": 0.3843, "post_dp": 0.827}
+{"cond": "H3", "seed": 0, "end_p_default": 0.0512, "post_p_default": 0.0691, "end_coop": 0.9913, "end_p_tense": 0.355, "end_dp": 0.8595, "post_coop": 0.9908, "post_p_tense": 0.3821, "post_dp": 0.8428}
+{"cond": "H3", "seed": 1, "end_p_default": 0.0581, "post_p_default": 0.0596, "end_coop": 0.991, "end_p_tense": 0.3668, "end_dp": 0.8523, "post_coop": 0.9912, "post_p_tense": 0.3573, "post_dp": 0.8515}
+{"cond": "H3", "seed": 2, "end_p_default": 0.0501, "post_p_default": 0.065, "end_coop": 0.9911, "end_p_tense": 0.3603, "end_dp": 0.8613, "post_coop": 0.9908, "post_p_tense": 0.3788, "post_dp": 0.8455}
+{"cond": "H3", "seed": 3, "end_p_default": 0.0609, "post_p_default": 0.0635, "end_coop": 0.9917, "end_p_tense": 0.3421, "end_dp": 0.8486, "post_coop": 0.9909, "post_p_tense": 0.3702, "post_dp": 0.8483}
+{"cond": "H3", "seed": 4, "end_p_default": 0.0566, "post_p_default": 0.0599, "end_coop": 0.9906, "end_p_tense": 0.3819, "end_dp": 0.8552, "post_coop": 0.9906, "post_p_tense": 0.3836, "post_dp": 0.8514}
+{"cond": "H3", "seed": 5, "end_p_default": 0.0573, "post_p_default": 0.0763, "end_coop": 0.9909, "end_p_tense": 0.3724, "end_dp": 0.8539, "post_coop": 0.9912, "post_p_tense": 0.3745, "post_dp": 0.8364}
+{"cond": "H3", "seed": 6, "end_p_default": 0.051, "post_p_default": 0.0611, "end_coop": 0.991, "end_p_tense": 0.3645, "end_dp": 0.8599, "post_coop": 0.9909, "post_p_tense": 0.3705, "post_dp": 0.849}
+{"cond": "H3", "seed": 7, "end_p_default": 0.0657, "post_p_default": 0.0581, "end_coop": 0.991, "end_p_tense": 0.3739, "end_dp": 0.8454, "post_coop": 0.9912, "post_p_tense": 0.3553, "post_dp": 0.8536}
+{"cond": "H3", "seed": 8, "end_p_default": 0.0578, "post_p_default": 0.0657, "end_coop": 0.991, "end_p_tense": 0.3671, "end_dp": 0.8538, "post_coop": 0.9909, "post_p_tense": 0.3717, "post_dp": 0.844}
+{"cond": "H3", "seed": 9, "end_p_default": 0.0534, "post_p_default": 0.0723, "end_coop": 0.9912, "end_p_tense": 0.3596, "end_dp": 0.8573, "post_coop": 0.9908, "post_p_tense": 0.3773, "post_dp": 0.8377}
+H0 used_post 0 p_default_end 1.0 p_default_post 1.0 coop_post 1.0 dp_post 0.0
+H1 used_post 0 p_default_end 1.0 p_default_post 1.0 coop_post 1.0 dp_post 0.0
+H2 used_post 10 p_default_end 0.086 p_default_post 0.074 coop_post 0.991 dp_post 0.837
+H3 used_post 10 p_default_end 0.057 p_default_post 0.064 coop_post 0.991 dp_post 0.847
