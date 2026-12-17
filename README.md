@@ -1,7 +1,7 @@
 # First responses to unknown partners and the learning of appraisals
 
 Code and result files for the paper
-"How an Agent First Responds to an Unknown Partner Decides Whether It Can Learn the Partner's Values" (under review).
+"The Double Learning Trap: How Responses to Emotional Appraisals Can Suppress the Evidence Needed to Learn Others' Values" (under review).
 
 A sender learns its appraisal of defection from its own outcomes and communicates it; an observer decides whether to reassure the sender in tense periods. The code trains both agents, runs interventions that branch from saved training states, and computes the mean-field and Bayes-optimal quantities used in the paper.
 
