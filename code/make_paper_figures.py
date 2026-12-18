@@ -63,12 +63,14 @@ def fig_branches():
     by = collections.defaultdict(list)
     for r in rows:
         by[r["branch"]].append(r)
-    order = [("B0", "No\nintervention"), ("B1_p00", "Fixed\n$p = 0$"), ("B2_e40", "Added\ndefections"),
+    # labels follow the branch names of Table 3
+    order = [("B0", "No\nintervention"), ("B1_p00", "Fixed\nreassurance,\n$p = 0$"),
+             ("B2_e40", "Added\ndefection\nexperience"),
              ("B3", "Exact\nappraisal"), ("B4", "Exact\nappraisal,\nblocked\nmessage"),
-             ("B5", "Safe\nsenders\nonly"), ("B6", "Vulnerable\nsenders\nonly"),
-             ("B3r", "Exact\nappraisal,\nnew\nobserver"),
-             ("B6o", "Vulnerable\nonly, reset\noptimizer"),
-             ("B6r", "Vulnerable\nonly, new\nobserver")]
+             ("B5", "Exact\nappraisal,\nsafe senders\nonly"), ("B6", "Exact\nappraisal,\nvulnerable\nsenders only"),
+             ("B3r", "Exact\nappraisal,\nreinitialized\nobserver"),
+             ("B6o", "Vulnerable\nsenders only,\nreset\noptimizer\nstate"),
+             ("B6r", "Vulnerable\nsenders only,\nreinitialized\nobserver\nand optimizer")]
     fig, ax = plt.subplots(figsize=(6.5, 2.45))
     ax.axhspan(-0.06, 0.1, color="#F2F2F2", lw=0, zorder=0)
     ax.axhline(0.1, color="#8C8C8C", lw=0.8, ls=(0, (4, 2)), zorder=1)
